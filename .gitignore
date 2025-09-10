@@ -1,0 +1,16 @@
+# Ambiente
+.env
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Testes/relatórios
+.cache/
+.coverage*
+htmlcov/
+venv/
+__pycache__/
